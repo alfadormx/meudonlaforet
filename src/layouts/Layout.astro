@@ -11,6 +11,7 @@ import Headline from '@alfadormx/blocks/primitives/Headline.astro';
 import LanguageToggle from '@alfadormx/blocks/primitives/LanguageToggle.astro';
 import type { MetaData } from '@alfadormx/blocks/types/metadata';
 import VercelAnalytics from '@vercel/analytics/astro';
+import SpeedInsights from '@vercel/speed-insights/astro';
 import { useCopy } from '@alfadormx/blocks/copy';
 import {
   CONTACT_ACTION,
@@ -52,6 +53,7 @@ const footerColumns = [
 
 <BaseLayout langCode={langCode} metadata={metadata}>
   <VercelAnalytics />
+  <SpeedInsights />
   <Header
     isSticky
     container={{
